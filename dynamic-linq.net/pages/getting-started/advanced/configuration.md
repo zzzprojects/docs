@@ -368,3 +368,16 @@ var config = new ParsingConfig
 };
 var result = customers.Where(config, "it.ToString() == \"test\"");
 ```
+
+
+#### MaxExpressionDepth (since v1.8.1)
+To fix a potential stack overflow issue, a maximum expression depth is introduced. The default value is 128.
+Nested expressions and unary operators share this limit. In case the limit is exceeded, a `ParseException` will be thrown.
+
+Set it to another value if you want to allow more or less nested expressions.
+``` csharp
+var config = new ParsingConfig
+{
+	MaxExpressionDepth = 16
+};
+```
