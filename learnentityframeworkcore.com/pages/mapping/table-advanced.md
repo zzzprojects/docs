@@ -3,7 +3,7 @@ title: Table (Advanced) in EF Core
 description: Learn how to configure Table Splitting, Entity Splitting, and SQL Server table-valued functions in EF Core using Fluent API.
 canonical: /mapping/table-advanced
 status: Published
-lastmod: 2026-11-23
+lastmod: 2026-12-22
 ---
 
 # Table (Advanced) in EF Core
