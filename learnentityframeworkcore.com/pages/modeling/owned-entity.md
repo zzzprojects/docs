@@ -1,5 +1,5 @@
 ---
-title: EF333 Core Owned Entity Types
+title: EF Core Owned Entity Types
 description: Learn how to configure Owned Entity Types in EF Core with OwnsOne and OwnsMany, including same-table, separate-table, nested, and JSON mappings.
 canonical: /modeling/owned-entity
 status: Published
